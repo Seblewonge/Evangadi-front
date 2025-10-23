@@ -1,5 +1,8 @@
 /* src/components/Footer/Footer.module.css */
-
+*{
+padding: 0%;
+margin: 0%;
+}
 /* 2. Styling: Base Footer Container */
 .footer {
   background-color: #3b4249; /* Dark background color from screenshot */
